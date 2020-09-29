@@ -6,7 +6,7 @@
 
    `java.runtime.version=11`
 
-4. Para configurar o _dynos_ que iremos usar no Heroku: criar o arquivo `Procfile` no diretório raiz do projeto, cujo conteúdo deve ser somente:
+4. Para configurar o _dyno_ que iremos usar no Heroku: criar o arquivo `Procfile` no diretório raiz do projeto, cujo conteúdo deve ser somente:
 
    `web: java $JAVA_OPTS -jar target/dependency/webapp-runner.jar --port $PORT target/*.war`
 
